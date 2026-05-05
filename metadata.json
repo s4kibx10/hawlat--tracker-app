@@ -1,0 +1,8 @@
+{
+  "name": "Hawlat Tracker - Personal Cloud Ledger",
+  "description": "A cloud-synced personal finance manager with Supabase for tracking money lent and borrowed, featuring Bangla language support and backup capabilities.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
